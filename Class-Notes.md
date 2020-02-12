@@ -19,4 +19,15 @@ expect (2+2).toEqual(4)
 expect (2+2).not.toBe(5);
 })
 ```
+https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-02/LECTURE_NOTES.md 
 
+# Class 3 (2/12/20) 
+**Data modeling** 
+MongoDB
+ORM(Object-Relational Mapping) for MongoDB -- Mongoose 
+1) Require library
+2) Create a food schema (assign to variable) 
+
+**Write all database operation as asynchronous**
+
+https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-03/LECTURE_NOTES.md
