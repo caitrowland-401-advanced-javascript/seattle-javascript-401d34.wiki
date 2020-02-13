@@ -22,3 +22,9 @@
 ### No SQL 
 * DB based on document storage - puts all the info into one record 
 * Typically keyed by ID so it acts like an object 
+* Document databases are great for “Read-Heavy” usage and frequent aggregations.
+
+** NoSQL Data Modeling ** 
+* Start by considering what data you NEED
+* Work backwards 
+
