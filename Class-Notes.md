@@ -31,3 +31,11 @@ ORM(Object-Relational Mapping) for MongoDB -- Mongoose
 **Write all database operation as asynchronous**
 
 https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-03/LECTURE_NOTES.md
+
+
+# Class 4 (2/13/20) 
+Lifecycle method -- method that runs on a mongoose object at a certain point in its lifecycle (CRUD gets invoked on object)
+
+** Mongoose - 2 important lifecycle methods **
+* Pre -- runs before we save/before the specified event gets called 
+* Post  -- runs after any time we do something 
