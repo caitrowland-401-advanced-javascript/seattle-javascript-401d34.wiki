@@ -39,3 +39,72 @@ Lifecycle method -- method that runs on a mongoose object at a certain point in 
 ** Mongoose - 2 important lifecycle methods **
 * Pre -- runs before we save/before the specified event gets called 
 * Post  -- runs after any time we do something 
+
+# Class 5 (2/14/20) 
+Linked list is a collection of values in some particular order 
+
+a -> b -> c -> d -> null
+head -> tail -------> null
+
+Arrays are random access -- you can access wherever in the array whenever you want
+Linked list, you have the head and the tail, you have to traverse to get where you want(think of an audio tape with no rewind). Ever node knows the next node, and no node knows what came before it. 
+
+doubly linked list
+null <-> a <-> b <-> c <-> null
+each node knows what came before it and what came after it 
+
+** Why would you use a linked list instead of an array? ** 
+Arrays leave an empty space, linked list you can just change to have a point to c
+Common use -- tail recursive function. It looks at the head and then complete the function and then moves on to the next to complete the next function with a modified list? 
+
+Linked list for fib sequence 
+0 -> 1 -> 1 -> 2 -> 3 -> 5 -> 8 ->null 
+
+**Implement a linked list in javascript **
+```
+class Node {
+  constructor (value, next) {
+     this.value = value;
+     this.next = next;
+  }
+}
+
+class LinkedList { 
+  constructor(head) { 
+  this.head = head;
+  }
+}
+
+const a = new Node (a, new Node(b, null))
+a -> b -> null
+```
+**OR** 
+```
+const b = new Node (b, null) 
+const a = new Node(a, b) 
+
+```
+append a node to the end 
+```
+append(node) {
+  if(this.head.next === null) {
+    this.head.next = node }
+}
+```
+extend for a linked list of any size 
+```
+append(node) {
+  let current = this.head;
+  while(current.next !== null) {
+    current = current.next
+  } current.next = node;
+}
+
+```
+
+**BIG O**
+(space & time)
+Time complexity is - it's really hard to predict how long a computer program will take to run. We have a concept that lets us predict by how much the time it takes for something to run will grow. How long will this scale? By how much will it grow. O(n) = linear time.Linear correlation between the size of input and the length of time it take to run. The n refers to the size of the input/number of things in input. 
+
+example of a constant -- adding two numbers since it will always take the same number of steps no matter how large the number is. 
+
