@@ -157,3 +157,13 @@ space complexity of generateFib would be O(1) because we only ever create 1 new 
 
 On every step of the traversal, set current to the next node and set pervious to current node.
 
+**Semantic Versioning **
+What is it? Major, Minor Patch (1.0.0) 
+Major - changes that break backwards capability
+Minor - backward compatible feature
+Patch - bug fixes 
+
+Backward compatible (or sometimes backward-compatible or backwards compatible) refers to a hardware or software system that can successfully use interfaces and data from earlier versions of the system or with other systems.
+
+NOTESY 
+most important thing is bin - bin stands for binary (in this context it means executable, this is what will actually run) 
