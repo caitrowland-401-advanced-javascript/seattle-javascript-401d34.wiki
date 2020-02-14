@@ -8,6 +8,8 @@
 
 Minimist parses command line functions 
 
+***
+
 # Class 2 (2/11/20) 
 **test**
 ```javascript 
@@ -21,6 +23,8 @@ expect (2+2).not.toBe(5);
 ```
 https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-02/LECTURE_NOTES.md 
 
+***
+
 # Class 3 (2/12/20) 
 **Data modeling** 
 MongoDB
@@ -31,6 +35,8 @@ ORM(Object-Relational Mapping) for MongoDB -- Mongoose
 **Write all database operation as asynchronous**
 
 https://github.com/codefellows/seattle-javascript-401d34/blob/master/class-03/LECTURE_NOTES.md
+
+***
 
 
 # Class 4 (2/13/20) 
@@ -107,4 +113,47 @@ append(node) {
 Time complexity is - it's really hard to predict how long a computer program will take to run. We have a concept that lets us predict by how much the time it takes for something to run will grow. How long will this scale? By how much will it grow. O(n) = linear time.Linear correlation between the size of input and the length of time it take to run. The n refers to the size of the input/number of things in input. 
 
 example of a constant -- adding two numbers since it will always take the same number of steps no matter how large the number is. 
+
+How can i write the fib seq as a linked list
+```
+class LinkedList {
+  make fib {
+   let current = 0
+   let next = 1
+   let temp 
+   while(true) { 
+     temp = current
+     current = next
+     next += temp
+     this.append(new Node(next, null))
+   }
+}
+
+```
+Big O would be O(n^2)because you're making a loop and your running through the loop n times, so it grows exponentially
+
+When you have loop within in a loop you are looking at exponential complexity because your are looking at a 2D object. 
+
+how can we make this faster?? 
+
+```
+generateFib () { 
+  let current = this.head;
+  let previous = null;
+  while(current.next !== null) {
+     previous = current;
+     current = current.next
+  }
+  this.append(current.val + previous.val);
+} 
+```
+
+**Space complexity **
+What is space complexity? -- How much additional stuff did you create in your algorithm? 
+Example of no space complexity O(1): 
+`function add(x, y) {return x+y) `
+
+space complexity of generateFib would be O(1) because we only ever create 1 new thing aka only adding one node
+
+On every step of the traversal, set current to the next node and set pervious to current node.
 
