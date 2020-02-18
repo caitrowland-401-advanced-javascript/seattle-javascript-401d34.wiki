@@ -20,6 +20,7 @@
 * Can reference, manipulate and transfer state
 * A “RESTful Endpoint” is a URI that identifies the resource
 * Generally speaking, RESTful endpoints deliver data in JSON format
+* an architecture for preforming RUD operations over HTTP
 
 ### REST Documentation (Swagger) 
 * The standard for documenting REST APIs is with a “live” documentation system: Open API (formerly “Swagger”)
