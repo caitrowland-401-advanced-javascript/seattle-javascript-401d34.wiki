@@ -167,3 +167,23 @@ Backward compatible (or sometimes backward-compatible or backwards compatible) r
 
 NOTESY 
 most important thing is bin - bin stands for binary (in this context it means executable, this is what will actually run) 
+
+# Class 6/7 (2/18/20) 
+HTTP, CRUD, & REST 
+
+HTTP knows nothing about what came before and after it. Everything that happens over HTTP is unique to that one HTTP request 
+
+REST is architecture for using HTTP to do CRUD operations. 
+
+HTTP and REST with Express 
+
+Express allows us to build a server that listens to various routes and for various verbs and then it does stuff with the requested data. 
+
+** CLASS DEMO **
+
+Test Driven Development 
+
+HOW TO WRITE SERVER TESTS 
+* modularize your server (module.exports including server and start function) 
+* require in the server by destructuring { server } = require('...../server.js');
+
