@@ -187,3 +187,6 @@ HOW TO WRITE SERVER TESTS
 * modularize your server (module.exports including server and start function) 
 * require in the server by destructuring { server } = require('...../server.js');
 
+### Class 8 (2/19/20) 
+
+
