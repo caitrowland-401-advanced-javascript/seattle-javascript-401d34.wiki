@@ -226,3 +226,38 @@ class Queue {
 }
     
 ```
+
+**IN CLASS DEMO**
+TDD 
+Will need to: 
+- peek
+- push 
+- pop 
+
+```
+describe ('stack, () => {
+  describe('peek()' => {
+    let testStack = new Stack()
+    describe('when the stack is empty', () => {
+      it('returns the stack\'s top element', () => {
+        expect(testStack.peek()).toEqual(top element/null)
+      })
+    })
+   describe('when the stack is populated', () => {
+    let testStack = new Stack();
+    testStack.push('a');
+    testStack.push('b');
+    testStack.push('c');
+    it('returns the top element of the stack', () => {
+     expect(testStack.peek()).toEqual('c')
+    })
+    it('doesn\'t change the length of the stack', () => {
+      expect(testStack.storage.length).toEqual(3);
+    })
+    })
+  })
+})
+```
+
+check coverage open coverage/1
+shift and unshift can be used for push and pop methods 
