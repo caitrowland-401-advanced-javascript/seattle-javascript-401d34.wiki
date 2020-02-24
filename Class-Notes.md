@@ -189,4 +189,40 @@ HOW TO WRITE SERVER TESTS
 
 ### Class 8 (2/19/20) 
 
+### Class 11 (2/24/20) 
+**Stacks and Queue **
+_**Stack**_
+* Enter at top, exit at top
+* First in Last out (FILO) & Last in First out (FILO)
+* Recursive data structure
+* Pop - to take something off top
+* Push - to add to top 
 
+_**Queue**_
+* Enter at the back, wait for everyone forward, eventually you're at the front 
+* Last in last out (LILO) & Fist in Last out (FIFO)
+* Non recursive data structure 
+* Enqueue - to add something to the back of a queue
+* Dequeue - to remove from the front 
+
+```
+class Stack { 
+  constructor() {
+     this.top = null;
+     this.storage = [];
+  }
+  peek() {
+    return this.top; (too see the top of the stack) 
+  }
+}
+
+```
+
+```
+class Queue {
+  constructor() {
+    this.storage = [];
+  }
+}
+    
+```
