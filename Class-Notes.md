@@ -261,3 +261,73 @@ describe ('stack, () => {
 
 check coverage open coverage/1
 shift and unshift can be used for push and pop methods 
+
+### Class 15 (2/28/2020)
+**Binary Trees**
+
+--- Depth First --- 
+Travers the tree along its edges until you get as far as you can, go back up and do it again on other branches.
+Traditionally uses a stack 
+Time is O(n)
+Space is O(n)
+
+Algorithm: 
+Start at root
+check to see if left is populated
+if so, traverse from left
+else, check if right if populated 
+if so, travers from right 
+else, 
+
+Easiest way to do a depth first traversal is to do a call stack 
+pseudo 
+```
+function traverse(root) {
+  let current = root
+  if(current ===null) {
+    return
+  } 
+  output current.value
+  if current.left !== null
+    stack.push(current)
+    traverse (current.left)
+  if current.right !==null
+    stack.push(current)
+    traverse (current.right) 
+  traverse (stack.pop())
+}
+```
+
+```
+function preOrder(root) {
+output root.value
+if root.left!=null
+preOrder(root.left)
+if root.right !==null
+preorder root.right
+}
+```
+
+**Breadth First Traversal**
+Goes level by level (get me everything thats at depth 1, get me everything at depth 2, ...) 
+Traditional way to do breadth first traversal is with a queue 
+iterative solution, you can do recursive, but you would need to keep track of where you came from and it would be very difficult. 
+
+Time - O(n)
+Space - O(n) for worse case if your tree was really wide 
+
+```
+  queue = new Queue
+function breadthTraversal (root) { 
+  queue.enqueue(root) 
+ while queue.peek() {
+  const current = queue.dequeue();
+  output current 
+if not null 
+  queue.enqueue(current.left)
+if not null 
+  queue.enqueue(current.right) 
+}
+
+}
+```
