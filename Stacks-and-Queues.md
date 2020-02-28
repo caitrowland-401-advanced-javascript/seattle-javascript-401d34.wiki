@@ -27,6 +27,7 @@ _peek_ view the top node
 
 **FIFO**
 First In First Out
+
 **LILO**
 Last In Last Out 
 
