@@ -11,10 +11,12 @@
 
 ### Traversals 
 * Traversing a tree allows us to search for a node, print out the contents of a tree, and much more! 
+
 **Depth First**
+
 * Prioritizing going through the depth (height) of the tree first.
 * methods include:
-- pre-order - the roots has to be looked a first, then read preorder function code from top to bottom
+- pre-order - the root has to be looked at first, then read preorder function code from top to bottom
 - in-order
 - post-order 
 * The most common way to traverse through a tree is to use recursion
