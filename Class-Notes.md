@@ -331,3 +331,16 @@ if not null
 
 }
 ```
+### Class 16 (3/2/2020)
+**Event-driven programming**
+```
+const EventEmitter = require('events'); //requires the built in Node module
+
+const myEmitter = new EventEmitter(); //instantiates a new emitter 
+
+myEmitter.on('event', callback() => {
+do something 
+}) ///adds event to listen to and what should happen when event happens 
+
+myEmitter.emit('event') //invoke 
+```
