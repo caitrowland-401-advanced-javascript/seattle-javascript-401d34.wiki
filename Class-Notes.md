@@ -346,3 +346,5 @@ myEmitter.emit('event') //invoke
 ```
 
 ### Class 17 (3/3/20) 
+### Class 18 (3/4/20)
+Collaborative whiteboard so that everyone can draw on the same whiteboard app using socket.io
