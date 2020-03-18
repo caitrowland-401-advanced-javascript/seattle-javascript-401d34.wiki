@@ -351,3 +351,53 @@ Collaborative whiteboard so that everyone can draw on the same whiteboard app us
 
 ### Class 19 (3/5/20)
 AWS! 
+
+
+### Class 28 
+React - build a tool that lets you send reqs to an API 
+
+Fetch - build in method that works a lot like superagent. Returns a raw stream object so you'll need to extract the json form it 
+
+```
+constructor () => { 
+super()
+this.state = {
+pokemon: []
+}
+}
+
+getManyPokemon = async () =< { 
+const raw = await fetch(pokemon_url) 
+const data = await raw.json()
+this.setState({
+pokemon: data.results
+```
+
+RENDER ONTO PAGE 
+
+```
+render () {
+  <div className ="app> 
+    <Header /> 
+    <button onClick={this.getManyPokemon}>Get Many Pokemon</button> 
+    <PokemonList content = {this.state.pokemon} />
+  </div> 
+}
+```
+
+ON index.js 
+```
+return ( 
+  <ul> 
+   {this.props.content.map(pokemon =>{ 
+     <li key={pokemon.name> 
+        <a href = {pokemon.url}>{pokemon.name}</a>
+     </li>
+```
+
+you can write additional props content such as 
+``` If (this.props.content.length { 
+return the render pokemon function 
+} else { 
+return ( 
+<div> no pokemon yet</div> 
