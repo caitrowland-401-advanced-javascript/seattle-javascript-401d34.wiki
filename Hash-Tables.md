@@ -14,6 +14,7 @@ _Data structures that utilize key value pairs_
 * A hash is the ability to encode the key that will eventually map to a specific location in the data structure that we can look at directly to retrieve the value
   -- the hash function takes a key and returns an integer
 
+
 ### Hashing 
 **Create a Hash**
 1) Create an array 
@@ -27,3 +28,28 @@ _Data structures that utilize key value pairs_
 * A collision occurs when more than one key hashes to the same index in an array.
 * Collisions are solved by changing the initial state of the buckets
 * Instead of starting them all as null we can initialize a LinkedList in each one!
+* Since different keys can lead to the same bucket it’s important to store the entire key/value pair in the bucket, not just the value.
+
+* Hash maps 
+**do this to store values** 
+  * accept a key
+  * calculate a value 
+  * Use modules to convert the hash int an array index
+  * store the key with the value by appending both to the end of a linked list 
+**to read values**
+  * accept a key
+  * calculate the hast of the key
+  * use modules to convert the hast into an array index
+  * use array index to access the short LinkedList
+  * search through bucket looking for a node with a matching key/value pair
+
+**Bucket sizes**
+* if a hash map has only a few buckets it will be densely full and have many collisions
+* if a hash map has more buckets it will be more sparsely populated, there will be less collisions, but there may be a lot of extra empty space.
+
+### Internal Methods 
+Add() - to addd 
+Find() - takes in a key, gets the Hash, and goes to the index location specified. Sees if key exists and return a value
+**Contains()** - will accept a key, and return a bool on if that key exists inside the hashtable. 
+**GetHash() **- will accept a key as a string, conduct the hash, and then return the index of the array where the key/value should be placed.
+
