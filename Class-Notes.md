@@ -401,3 +401,15 @@ return the render pokemon function
 } else { 
 return ( 
 <div> no pokemon yet</div> 
+
+### Class 31 (3/23/20)
+
+maps
+```
+const myMap = new Map()
+myMap.size (will return 0) 
+to add something to a map
+myMap.set('fruitTypes', ['banana', 'orange', 'cherry])
+            ^Key^                 ^ values ^
+
+```
