@@ -2,6 +2,8 @@
 **Framework for making stores**
 * Specifies a few different means of building a reducer and action set that work well together and are easier to understand and integrate 
 
+To install: npm install @reduxjs/toolkit
+
 ### Something included in Redux Toolkit 
 * **configureStore()** wraps createStore to provide a simplified config option and good defaults 
 * **createReducer()** lets you supply a lookup table fo action types to case reducer functions 
